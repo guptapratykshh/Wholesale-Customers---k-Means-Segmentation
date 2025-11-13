@@ -1,0 +1,82 @@
+WHOLESALE CUSTOMERS - CLUSTER PERSONAS
+============================================================
+
+Analysis Date: 2025-11-13 18:36:01
+Optimal Number of Clusters: 3
+Total Customers: 440
+
+
+CLUSTER 0 PERSONA
+============================================================
+Cluster Size: 45 customers (10.2% of total)
+
+SPENDING PROFILE:
+  Total Annual Spending: $76,376
+  Average per Category: $12,729
+  
+  Top Spending Categories:
+    1. Grocery: $28,656
+    2. Milk: $19,386
+
+CHARACTERISTICS:
+  - Primary Focus: Grocery products
+  - Secondary Focus: Milk products
+  - Spending Level: Moderate
+
+MARKETING RECOMMENDATIONS:
+  - Target this segment with Grocery and Milk promotions
+  - Consider bundle deals combining top categories
+  - Focus on volume discounts for high-spending customers
+============================================================
+
+
+
+CLUSTER 1 PERSONA
+============================================================
+Cluster Size: 393 customers (89.3% of total)
+
+SPENDING PROFILE:
+  Total Annual Spending: $27,649
+  Average per Category: $4,608
+  
+  Top Spending Categories:
+    1. Fresh: $12,063
+    2. Grocery: $5,535
+
+CHARACTERISTICS:
+  - Primary Focus: Fresh products
+  - Secondary Focus: Grocery products
+  - Spending Level: Low
+
+MARKETING RECOMMENDATIONS:
+  - Target this segment with Fresh and Grocery promotions
+  - Consider bundle deals combining top categories
+  - Focus on volume discounts for high-spending customers
+============================================================
+
+
+
+CLUSTER 2 PERSONA
+============================================================
+Cluster Size: 2 customers (0.5% of total)
+
+SPENDING PROFILE:
+  Total Annual Spending: $158,280
+  Average per Category: $26,380
+  
+  Top Spending Categories:
+    1. Frozen: $48,702
+    2. Fresh: $34,782
+
+CHARACTERISTICS:
+  - Primary Focus: Frozen products
+  - Secondary Focus: Fresh products
+  - Spending Level: High
+
+MARKETING RECOMMENDATIONS:
+  - Target this segment with Frozen and Fresh promotions
+  - Consider bundle deals combining top categories
+  - Focus on volume discounts for high-spending customers
+============================================================
+
+
