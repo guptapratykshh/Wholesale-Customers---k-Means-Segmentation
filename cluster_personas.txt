@@ -1,7 +1,7 @@
 WHOLESALE CUSTOMERS - CLUSTER PERSONAS
 ============================================================
 
-Analysis Date: 2025-11-13 18:36:01
+Analysis Date: 2025-11-15 23:26:06
 Optimal Number of Clusters: 3
 Total Customers: 440
 
